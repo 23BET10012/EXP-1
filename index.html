@@ -1,97 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Student Registration Form</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-image: url("https://i.ytimg.com/vi/zEr-mm8OSGo/sddefault.jpg");
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .container {
-            background-color: rgba(255, 255, 255, 0.92);
-            padding: 30px;
-            border-radius: 12px;
-            width: 360px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-        }
-
-        h2 {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        label {
-            display: block;
-            margin-top: 12px;
-            font-weight: bold;
-        }
-
-        input, textarea {
-            width: 100%;
-            padding: 10px;
-            margin-top: 6px;
-            border-radius: 6px;
-            border: 1px solid #ccc;
-            box-sizing: border-box;
-        }
-
-        textarea {
-            resize: none;
-            height: 40px;
-        }
-
-        button {
-            margin-top: 20px;
-            width: 100%;
-            padding: 12px;
-            background-color: #007bff;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #0056b3;
-        }
-
-    </style>
+  <meta charset="UTF-8">
+  <title>Account Balance Card</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link to external CSS -->
 </head>
 <body>
 
-<div class="container">
-    <h2>Student Registration</h2>
-    <form>
-        <label for="name">Name:</label>
-        <textarea id="name" name="name" placeholder="Enter your name"></textarea>
-
-        <label for="uid">UID:</label>
-        <textarea id="uid" name="uid" placeholder="Enter your UID"></textarea>
-
-        <label for="email">Email:</label>
-        <textarea id="email" name="email" placeholder="Enter your email"></textarea>
-
-        <label for="age">Age:</label>
-        <input type="number" id="age" name="age" placeholder="Age" min="1" max="100">
-
-        <label for="dob">Date of Birth:</label>
-        <input type="date" id="dob" name="dob">
-
-        <button type="submit">Register</button>
-    </form>
-</div>
+  <div class="card">
+    <div class="balance">₹ 10,000</div>
+    <button class="btn deposit">Deposit</button>
+    <button class="btn withdraw">Withdraw</button>
+  </div>
 
 </body>
 </html>
